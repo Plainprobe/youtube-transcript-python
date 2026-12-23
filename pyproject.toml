@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "plainprobe-youtube-transcript"
+version = "0.1.0"
+description = "YouTube transcripts for servers that YouTube blocks. Same fetch() call as youtube-transcript-api, through a paid Apify Actor."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Plainprobe" }]
+keywords = ["youtube", "transcript", "captions", "subtitles", "youtube-transcript-api", "RequestBlocked", "IpBlocked", "rag"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Typing :: Typed"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Plainprobe/youtube-transcript-python"
+Service = "https://apify.com/plainprobe/youtube-transcript-ai"
