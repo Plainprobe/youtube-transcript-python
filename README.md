@@ -13,8 +13,10 @@ YouTube transcripts for Python code that runs **on a server YouTube blocks**. Sa
 ## Use it
 
 ```bash
-pip install plainprobe-youtube-transcript
+pip install "git+https://github.com/Plainprobe/youtube-transcript-python"
 ```
+
+The package is not on PyPI yet. Without git, install `https://github.com/Plainprobe/youtube-transcript-python/archive/refs/heads/main.zip` instead.
 
 Create a token in the [Apify Console](https://console.apify.com/settings/integrations) and set it as `APIFY_TOKEN`.
 
