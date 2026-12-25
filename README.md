@@ -31,13 +31,14 @@ print(transcript.language_code, transcript[0])
 ### Free library first, this one only when it is blocked
 
 ```python
+from requests.exceptions import RetryError
 from youtube_transcript_api import RequestBlocked, YouTubeTranscriptApi as Direct
 from plainprobe_youtube_transcript import YouTubeTranscriptApi as Hosted
 
 def get_transcript(video_id, languages=("en",)):
     try:
         return Direct().fetch(video_id, languages=languages)
-    except RequestBlocked:  # IpBlocked is a subclass
+    except (RequestBlocked, RetryError):  # RetryError: HTTP 429 behind a Webshare proxy
         return Hosted().fetch(video_id, languages=languages)
 ```
 
